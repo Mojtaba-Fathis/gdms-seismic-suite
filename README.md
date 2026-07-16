@@ -48,10 +48,6 @@ python main.py
    spectra.
 4. Export results to CSV.
 
-## Background
-Developed as a Scientific Visualization class project, Department of Civil
-Engineering, National Taipei University of Technology (NTUT), under the
-supervision of Prof. Yang, Yuan-Sen.
 
 ## License
 MIT (see `LICENSE`).
