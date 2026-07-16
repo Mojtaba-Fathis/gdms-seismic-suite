@@ -1,0 +1,6 @@
+PyQt5>=5.15
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+matplotlib>=3.6
+obspy>=1.4
